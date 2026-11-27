@@ -1,0 +1,972 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaurang Kishore — Krypton Punk Portfolio (Edition 2)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2842011d5b5ee4e8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F5B700',
+        'on-accent': '#111111',
+        'ink': '#111111',
+        'light-primary': '#003875',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B4F9C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#B90C17',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D62828',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#4B3600',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F5B700',
+        'light-on-tertiary-container': '#111111',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-surface': '#F6F2E9',
+        'light-surface-container-lowest': '#FDFBF7',
+        'light-surface-container-low': '#EFE9DC',
+        'light-surface-container': '#E8E0D0',
+        'light-surface-container-high': '#DFD5C2',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#3D3A34',
+        'light-outline': '#111111',
+        'light-outline-variant': '#C9C0B0',
+        'light-inverse-surface': '#141414',
+        'light-inverse-on-surface': '#F6F2E9',
+        'dark-primary': '#AAC7FF',
+        'dark-on-primary': '#002F64',
+        'dark-primary-container': '#0B4F9C',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB4AB',
+        'dark-on-secondary': '#690006',
+        'dark-secondary-container': '#B90C17',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#F5B700',
+        'dark-on-tertiary': '#111111',
+        'dark-tertiary-container': '#684C00',
+        'dark-on-tertiary-container': '#F5B905',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-surface': '#12151E',
+        'dark-surface-container-lowest': '#0C0E14',
+        'dark-surface-container-low': '#191D28',
+        'dark-surface-container': '#212634',
+        'dark-surface-container-high': '#2B3142',
+        'dark-on-surface': '#F6F2E9',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#F6F2E9',
+        'dark-outline-variant': '#3E4556',
+        'dark-inverse-surface': '#F6F2E9',
+        'dark-inverse-on-surface': '#111111',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bebas Neue"', 'sans-serif'],
+        'headline': ['"Bebas Neue"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['80px', { lineHeight: '76px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '1px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '56px', letterSpacing: '1px', fontWeight: '400' }],
+        'display-md-mobile': ['32px', { lineHeight: '34px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '42px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '30px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .panel-shadow {
+      box-shadow: 6px 6px 0px #111111;
+      transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 160ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .panel-interactive:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 10px 10px 0px #111111;
+    }
+    .btn-shadow {
+      box-shadow: 4px 4px 0px #111111;
+      transition: transform 120ms ease-out, box-shadow 120ms ease-out;
+    }
+    .btn-shadow:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px #111111;
+    }
+    .btn-shadow:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0px #111111;
+    }
+    .tag-shadow {
+      box-shadow: 2px 2px 0px #111111;
+    }
+    .zine-grid {
+      background-image:
+        linear-gradient(to right, rgba(17, 17, 17, 0.16) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 17, 17, 0.16) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .zine-grid-dark {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    @keyframes heroSlam {
+      0% { opacity: 0; transform: translateY(16px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .hero-slam-1 { animation: heroSlam 400ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .hero-slam-2 { animation: heroSlam 400ms cubic-bezier(0.22, 1, 0.36, 1) 80ms both; }
+    .hero-slam-3 { animation: heroSlam 400ms cubic-bezier(0.22, 1, 0.36, 1) 160ms both; }
+    .hero-slam-4 { animation: heroSlam 460ms cubic-bezier(0.22, 1, 0.36, 1) 220ms both; }
+    @keyframes zineMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: zineMarquee 24s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    .reveal-panel {
+      opacity: 1;
+    }
+    .reveal-panel.panel-pop {
+      animation: heroSlam 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes punkGlitch {
+      0% { transform: translate(0); text-shadow: 2px 0 #D62828, -2px 0 #0B4F9C; }
+      20% { transform: translate(-2px, 1px); text-shadow: -3px 0 #D62828, 3px 0 #0B4F9C; }
+      40% { transform: translate(2px, -1px); text-shadow: 3px 0 #F5B700, -2px 0 #D62828; }
+      60% { transform: translate(-1px, 0); text-shadow: -2px 0 #0B4F9C, 2px 0 #D62828; }
+      80% { transform: translate(1px, 1px); text-shadow: 2px 0 #D62828, -2px 0 #0B4F9C; }
+      100% { transform: translate(0); text-shadow: none; }
+    }
+    .glitch-card:hover .glitch-title {
+      animation: punkGlitch 320ms steps(2, end) 1;
+    }
+    .glitch-media {
+      position: relative;
+    }
+    .glitch-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(17, 17, 17, 0.09) 0px,
+        rgba(17, 17, 17, 0.09) 2px,
+        transparent 2px,
+        transparent 5px
+      );
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 140ms ease-out;
+    }
+    .glitch-card:hover .glitch-media::after {
+      opacity: 1;
+    }
+    .speech-bubble {
+      position: relative;
+    }
+    .speech-bubble::after {
+      content: "";
+      position: absolute;
+      bottom: -12px;
+      left: 24px;
+      width: 0;
+      height: 0;
+      border-left: 10px solid transparent;
+      border-right: 10px solid transparent;
+      border-top: 12px solid #111111;
+    }
+    .speech-bubble::before {
+      content: "";
+      position: absolute;
+      bottom: -9px;
+      left: 26px;
+      width: 0;
+      height: 0;
+      border-left: 8px solid transparent;
+      border-right: 8px solid transparent;
+      border-top: 10px solid #F5B700;
+      z-index: 1;
+    }
+    .speech-bubble.speech-sent::before {
+      border-top-color: #D62828;
+    }
+    @keyframes supergirlFlyby {
+      0% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 0.55; }
+      20% { transform: translate(-24px, -18px) scale(1.12) rotate(-6deg); opacity: 0.95; }
+      55% { transform: translate(-260px, -28px) scale(1.18) rotate(-10deg); opacity: 0.95; }
+      80% { transform: translate(24px, -12px) scale(1.06) rotate(4deg); opacity: 0.85; }
+      100% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 0.55; }
+    }
+    .supergirl-flyby {
+      animation: supergirlFlyby 1200ms cubic-bezier(0.22, 1, 0.36, 1) 1;
+    }
+    @keyframes supermanFlyby {
+      0% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 0.55; }
+      20% { transform: translate(24px, -18px) scale(1.12) rotate(6deg); opacity: 0.95; }
+      55% { transform: translate(220px, -28px) scale(1.18) rotate(10deg); opacity: 0.95; }
+      80% { transform: translate(-24px, -12px) scale(1.06) rotate(-4deg); opacity: 0.85; }
+      100% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 0.55; }
+    }
+    .superman-flyby {
+      animation: supermanFlyby 1200ms cubic-bezier(0.22, 1, 0.36, 1) 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slam-1, .hero-slam-2, .hero-slam-3, .hero-slam-4, .marquee-track, .reveal-panel.panel-pop, .glitch-card:hover .glitch-title, .supergirl-flyby, .superman-flyby {
+        animation: none !important;
+      }
+      .panel-shadow, .btn-shadow {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Zine Masthead Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b-2 border-light-outline">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#intro" class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs bg-light-primary-container text-light-on-primary-container border-2 border-light-outline rounded-sm tag-shadow font-headline text-headline-md uppercase">
+            GK
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md uppercase leading-none text-light-on-surface">The Daily Bugle // GK</span>
+            <span class="font-label text-label-md uppercase text-light-secondary">Issue #2025 // Software Engineer</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="flex flex-wrap items-center gap-gutter-md md:gap-gutter-lg">
+          <a href="#projects" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Projects</a>
+          <a href="#experience" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Experience</a>
+          <a href="#arsenal" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Skills</a>
+          <a href="#contact" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../../uploads/resume-16c773.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm btn-shadow">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Resume</span>
+          </a>
+          <button id="nav-copy-email" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-accent text-on-accent border-2 border-light-outline rounded-sm btn-shadow">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Copy Email</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 1: Newspaper Front-Page Masthead Hero -->
+      <section id="intro" class="relative overflow-hidden border-b-2 border-light-outline bg-light-surface zine-grid">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5I59It4CZ8a02tqaFxkuotlN8upb6fB5CZ7BJCw_NhUrntKzun9nJU9PNl15GcYqLQY8DIcc8SHtKhJhd5pdohQouGq3kh_zsDb7AByalXHPszXaqjfrHCNZJzhxVjg2v6wWIF9AApF6C8jTinZ6dYRXd83NPdsejW25eI7nTrt9tX7Ga_VE_eD2Kqz9NYTjr_YYHKngTFhORVXHYQBg04V1LKGY25Pis5cNpdI4Qm8ZTRrLsDL9WL7tIKchv6Vqr8w" alt aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute right-0 top-0 w-96 scale-125 origin-top-right opacity-30 mix-blend-multiply z-0" data-stitch-original-src="170c1712e047565c===../../images/sketch_metropolis_globe.jpg">
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+          <!-- Edition Strip -->
+          <div class="hero-slam-1 flex flex-wrap items-center justify-between gap-gutter-sm border-b-2 border-light-outline pb-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline rounded-sm tag-shadow">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">bolt</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Metropolis Punk Edition</span>
+              </span>
+              <span class="px-gutter-md py-gutter-xs bg-light-surface-container-lowest border-2 border-light-outline rounded-sm font-label text-label-md uppercase">
+                VIT Bhopal // B.Tech CSE &#39;28
+              </span>
+            </div>
+            <span class="font-label text-label-md uppercase text-light-primary">Vol. 25 // Open for 2026 Internships</span>
+          </div>
+
+          <!-- Split Front-Page Spread -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="hero-slam-2 font-display text-display-lg-mobile md:text-display-lg uppercase text-light-on-surface text-balance">
+                GAURANG KISHORE
+              </h1>
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="hero-slam-2 font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                Software engineer and open-source contributor crafting AI repository intelligence, resilient Spring Boot backends, and concurrent LLM inference runtimes.
+              </p>
+
+              <!-- Primary Actions -->
+              <div class="hero-slam-3 flex flex-wrap items-center gap-gutter-md">
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-light-primary-container text-light-on-primary-container border-2 border-light-outline rounded-sm btn-shadow">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Inspect Projects</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                </a>
+                <a href="#contact" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm btn-shadow">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Send Dispatch</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                </a>
+              </div>
+
+              <!-- 3-Card Direction Bar -->
+              <div class="hero-slam-4 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-xs items-stretch">
+                <a href="#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md btn-shadow flex flex-col justify-between gap-gutter-xs">
+                  <header class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">01 // Projects</span>
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">north_east</span>
+                  </header>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">CodeGraph &amp; More</p>
+                </a>
+
+                <a href="#experience" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md btn-shadow flex flex-col justify-between gap-gutter-xs">
+                  <header class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">02 // Experience</span>
+                    <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">north_east</span>
+                  </header>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">3 YC OSS Teams</p>
+                </a>
+
+                <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md btn-shadow flex flex-col justify-between gap-gutter-xs">
+                  <header class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">03 // Contact</span>
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">north_east</span>
+                  </header>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Email &amp; Socials</p>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Hero Artwork -->
+            <div class="lg:col-span-5 hero-slam-4">
+              <figure id="hero-panel" class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md panel-shadow panel-interactive">
+                <div class="border-2 border-light-outline overflow-hidden bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJiK4iX3JanPbKPksvmeSxpIBsCLKP2kFZJ9GKHGSO3ROVoK4-QFSX4McZtUPFS3KxHRNEJeCnNk61eN9TpfBGuyMi_vqzHL0LN1-QRdrDMJ-VMHzCz7wIMQB8NXKzNp5Xc-IGjcgsvBIW7NXQVACzi02cPjWHci6huzcOKzH7cNVSy9mlTYVIRnyb4v8961nfiHtE2ihBBpmlcIMTkUAw5DihyiRpqxMR_RU52wHYaibOr5NHLe4fmxgLsQ" alt="Punk-zine and Silver-Age comic illustration featuring a geometric diamond shield and Metropolis skyline" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.03]" data-stitch-original-src="6e3e3181d46ad772===../../images/hero_krypton_punk.jpg">
+                </div>
+                <figcaption class="pt-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md uppercase text-light-on-surface">KRYPTON PUNK // VOL. 25</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-accent text-on-accent border-2 border-light-outline font-label text-label-md uppercase">SHIPPING CODE</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Kinetic Zine Marquee Ticker -->
+      <div class="marquee-wrap border-b-2 border-light-outline bg-accent text-on-accent overflow-hidden py-gutter-sm select-none" aria-hidden="true">
+        <div class="marquee-track font-label text-label-md uppercase tracking-wider">
+          <span class="px-gutter-lg">CODEGRAPH AST INTELLIGENCE //</span>
+          <span class="px-gutter-lg">VOYAGER AI TRAVEL //</span>
+          <span class="px-gutter-lg">SNIP REDIS PLATFORM //</span>
+          <span class="px-gutter-lg">0SEC LABS (YC F26) //</span>
+          <span class="px-gutter-lg">LUCEBOX (YC W27) //</span>
+          <span class="px-gutter-lg">ROWBOAT (YC S24) //</span>
+          <span class="px-gutter-lg">CODEGRAPH AST INTELLIGENCE //</span>
+          <span class="px-gutter-lg">VOYAGER AI TRAVEL //</span>
+          <span class="px-gutter-lg">SNIP REDIS PLATFORM //</span>
+          <span class="px-gutter-lg">0SEC LABS (YC F26) //</span>
+          <span class="px-gutter-lg">LUCEBOX (YC W27) //</span>
+          <span class="px-gutter-lg">ROWBOAT (YC S24) //</span>
+        </div>
+      </div>
+
+      <!-- SECTION 2: Equal-Height 3-Column Glitch Projects Grid -->
+      <section id="projects" class="relative overflow-hidden border-b-2 border-light-outline bg-light-surface-container-low zine-grid">
+        <img id="superman-sketch" src="https://lh3.googleusercontent.com/aida/ALJJyrC9MEkQFUiJLyDd4Erf13uvrlB9zmd2uHpf33Co-tocaT7HM6QpJfqMbnohYUOkeGXBeHLZO4GkTEDNtGajRUqzU5LBId3o4nU6vQyHPHu_Sl0Wws1sCtISscUYz46oxpbK071J-tELGqf8JRT_a_TbXEItdFTe0CSvX47dnsQJ2buEbJin2A3WqEMgjLcZkowCSzI7ySooWyXdbAK_pAiCKfNCudepmIhZxfDskAGVpEck5JmLr-uOzRXgUX2B3h1z" alt="Ink sketch of Superman smiling with Krypto the Superdog — click for synchronized easter egg" title="Click Kal-El &amp; Krypto or Kara to fly together!" class="hidden md:block cursor-pointer select-none absolute left-80 top-0 w-72 opacity-55 mix-blend-multiply z-20 transition-opacity duration-state-change hover:opacity-90" data-stitch-original-src="9d3015523ac44985===../../images/sketch_superman_krypto.jpg">
+        <div id="superman-toast" class="hidden pointer-events-none absolute left-80 top-4 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline rounded-full px-gutter-md py-gutter-xs tag-shadow font-label text-label-md uppercase z-30">
+          LOOK! UP IN THE SKY! // KAL-EL &amp; KRYPTO
+        </div>
+        <img id="supergirl-sketch" src="https://lh3.googleusercontent.com/aida/ALJJyrCJ946sGVAfTStGONyTIv2gusrEHLhtwwl3la7eXm4TR4M56WBOn_HqXL_MTvRx91oIztCaGjTVBZEPRAuwErxBQssKf_IPk6Ay2U_NkGa4rBWJlpLABCrpEjM6rWruVnXkTTFxIdthK6kCffeXvf3pxwgbrsT-DL5kAAIWTJW90gKpVeOBmEIJA2sLkxrIuypoZgqe0XUbeSINBDzbZT2AaR6bVlCG8-N8yiWp-e7J_RQ4jw8ZEICZbrVEjrhq" alt="Supergirl sketch — click for synchronized easter egg" title="Click Kara or Kal-El &amp; Krypto to fly together!" class="hidden md:block cursor-pointer select-none absolute right-72 top-0 w-72 opacity-55 mix-blend-multiply z-20 transition-opacity duration-state-change hover:opacity-90" data-stitch-original-src="2b92bbc6f971390e===../../images/sketch_supergirl_v2.jpg">
+        <div id="supergirl-toast" class="hidden pointer-events-none absolute right-72 top-4 bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline rounded-full px-gutter-md py-gutter-xs tag-shadow font-label text-label-md uppercase z-30">
+          UP, UP &amp; AWAY! // KARA
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-gutter-xl md:py-section flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b-2 border-light-outline pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-light-secondary">Section 01 // Shipped Systems</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface">
+                Projects Grid
+              </h2>
+            </div>
+
+            <!-- Interactive Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter projects">
+              <button type="button" data-filter="all" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-accent text-on-accent border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                <span data-design-text-token="label-md">All (3)</span>
+              </button>
+              <button type="button" data-filter="ai" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm font-label text-label-md uppercase hover:bg-light-surface-container">
+                <span data-design-text-token="label-md">AI &amp; AST</span>
+              </button>
+              <button type="button" data-filter="fullstack" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm font-label text-label-md uppercase hover:bg-light-surface-container">
+                <span data-design-text-token="label-md">Full-Stack</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3-Column Comic Strip Projects Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Project 1: CodeGraph -->
+            <article data-category="ai" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card glitch-card group h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-sm panel-shadow panel-interactive reveal-panel flex flex-col justify-between overflow-hidden">
+              <div>
+                <div class="glitch-media border-b-2 border-light-outline bg-light-surface-container overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAu1ysLhon-2J1Q3csughLaoVY0F5YoNVR4EesrKmpWhwnvJ0m5ldIWHjYqKI-Vy7bRjOCfQ5iZwTfODTY7t0-_mqWF2Kk-FwbAFkpvr9JGmJqD1UT-vJlP5QF_Y3I9knj6UUzYGCFZeM-tYrVG7L8mMwYQuJbHvXUnm3wANtwmiDESQ-_hG_4APhyCqLQDRS3eYaBzQEcQSktea5olj4312OeGB3loLTBas4e16LytREZjabFyfEOuc2dB" alt="Illustration of CodeGraph AST repository dependency graph" class="w-full aspect-video object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="f002f0367dbb907b===../../images/project_codegraph.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">Repository Intelligence</span>
+                    <h3 data-design-text-token="headline-md" class="glitch-title font-headline text-headline-md uppercase text-light-on-surface">
+                      CodeGraph
+                    </h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Constructs AST-based code graphs from GitHub repos or ZIPs with semantic vector search and interactive architecture visualization.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">TypeScript</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">AST Analysis</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">Embeddings</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="p-gutter-lg pt-gutter-md border-t-2 border-light-outline-variant flex flex-wrap items-center gap-gutter-sm">
+                <a href="https://code-graph-ivory.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary-container border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span data-design-text-token="label-md">View Live App</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                </a>
+                <a href="https://github.com/gaurang2456/CodeGraph" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-surface text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span data-design-text-token="label-md">GitHub</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 2: Voyager -->
+            <article data-category="ai fullstack" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card glitch-card group h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-sm panel-shadow panel-interactive reveal-panel flex flex-col justify-between overflow-hidden">
+              <div>
+                <div class="glitch-media border-b-2 border-light-outline bg-light-surface-container overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5pJRQ9qPeD-saIXZ87dNjqgQgpPfMxyEGpSVcBr7huV3MysMTV_EzKnXqVOXDWGII9Bm4hsvZ3386WBosXiZof-hBBoSyQORJMbDR2XTmoySPu8CGzgY1UM-FPtQCuSijEA_3fTgPydid3peU6ofnArnAipiAHVLFReQGRwob6posLNQWLersEVD5_QH5-w7VmTsoSxfLqUVtvK_LiguiOqq9YkjYIMvXO5tf60Eo7ZHUxW7b15KQHME" alt="Illustration of Voyager AI-powered travel route map" class="w-full aspect-video object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="88cf3250c506d8d0===../../images/project_voyager.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">AI Travel Planning</span>
+                    <h3 data-design-text-token="headline-md" class="glitch-title font-headline text-headline-md uppercase text-light-on-surface">
+                      Voyager
+                    </h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Layered Spring Boot 3 &amp; JWT backend orchestrating Gemini AI, Google Maps, and OpenWeather APIs for map-first itineraries.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">Spring Boot 3</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">React + TS</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">Gemini API</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="p-gutter-lg pt-gutter-md border-t-2 border-light-outline-variant flex flex-wrap items-center gap-gutter-sm">
+                <a href="https://voyager-3pd4.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary-container border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span data-design-text-token="label-md">View Live App</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                </a>
+                <a href="https://github.com/gaurang2456/Voyager" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-surface text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span data-design-text-token="label-md">GitHub</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 3: SNIP -->
+            <article data-category="fullstack" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card glitch-card group h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-sm panel-shadow panel-interactive reveal-panel flex flex-col justify-between overflow-hidden">
+              <div>
+                <div class="glitch-media border-b-2 border-light-outline bg-light-surface-container overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqYZg9A7vP3M2GS5Bu4UzKWFotVBiTX1uyZza85CQHQ-moK8l9UZOJ_lYliGNWRF4CG-S63U7-99h2Elk89EtESysNPF5Dj2QKoh31ZTSKkwJtJtHL06CkOigxZh_y9dutLfQuvIXMORlBGCVUrQLqeAcy6r8eNuv3wyG-fWY3QM2Ct8QcxnI9Dc_VjniTpmLLDSmS2fW2MQJ2IWE8LGzmSOH067B6SxIyGE10YvBpj1gZOCLo6g" alt="Illustration of SNIP Redis-cached URL management platform" class="w-full aspect-video object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="eef62e5dd7b1b6de===../../images/project_snip.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">URL Management Platform</span>
+                    <h3 data-design-text-token="headline-md" class="glitch-title font-headline text-headline-md uppercase text-light-on-surface">
+                      SNIP
+                    </h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Custom aliases, ZXing QR generation, expiry lifecycles, and Redis hot-path caching decoupling redirect throughput from MySQL.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">Spring Boot 3</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">Redis</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-light-surface-container border-2 border-light-outline font-label text-label-md uppercase">Docker</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="p-gutter-lg pt-gutter-md border-t-2 border-light-outline-variant flex flex-wrap items-center gap-gutter-sm">
+                <a href="https://snip-delta-two.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary-container border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span data-design-text-token="label-md">View Live App</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                </a>
+                <a href="https://github.com/gaurang2456/SNIP" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-surface text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span data-design-text-token="label-md">GitHub</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Experience (Editorial Dossier Stack) -->
+      <section id="experience" class="relative overflow-hidden border-b-2 border-light-outline bg-light-surface zine-grid">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCh5RifEBgBzKKsFpPmEkyEQLyImPtxziY1CTpUxmNmvpK8xvZdL17X8xRq4L2B4HzNT1CZs9waBv5CINAr2olcmLtZRl37GWpW-YZpHnt7yk6qwolodEhwG94lv1gVqFJeWQ0dxbl87zyhCyndm_ez3cLjwW6_lBY7xPyhLKzGiUWeOW_6ZH7Wcx1x7dtyux93va7-GsSEOJmchHc9HdCTrvBdxQYQ6QSLdto56InD0g8l7HqzKE2W6LLR1Q" alt aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute left-0 top-6 w-96 scale-125 origin-top-left opacity-35 mix-blend-multiply z-0" data-stitch-original-src="86f448fe37aabf21===../../images/sketch_jimmy_olsen.jpg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzNXsx-cGo8Lp0BF_z4Dp97b9VaVhOveuxqWcVpScUHysRFMg--0186G0fSRPQmu1v48b8VmnqMiz7SCV1i_HZs2ZwvS8Sy9ijPPi2IUcmJaZ1_mN7yRNXJbhHqDYFPnxr0ygmszZ1aTIuOtmobhlk2XrXt-q8aNQKmgK0xjv1oYCx2Snys86bSi3m3_--Nhvi6MpkF07R3B96-jyLLtxeJtonyrocd9MnSiSWbf10aTziV_2riskHARSR_GrF" alt aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute left-0 bottom-24 w-80 scale-115 origin-bottom-left opacity-30 mix-blend-multiply z-0" data-stitch-original-src="170f0c39ca8d5ad6===../../images/sketch_daily_planet.jpg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBevauU7tB4w3vXVOBajlOphbLwdXEnKMtzmwgw1QCnOeHCN9OURbUmVTKisDkAkire5tkLAbc3juuXzs6zwvbzLRbv_p1Eah_-8jWT3ZxOhCQZ1fHIXt1u93u_FrQqM4Np6VdXVGXqUUQbBuaJmVzOAx7_wlS441yJvB92v7HWO-cW7jVOYUjxWRBLb5-LIg0vhVuAhyp0Z-IT0rEcJKc-OZWrBtlswNR27MZRGEvMyGtADNkeFg6iSe_m27w" alt aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute right-0 top-2 w-96 scale-125 origin-top-right opacity-35 mix-blend-multiply z-0" data-stitch-original-src="863c030aecb54dc8===../../images/sketch_perry_white.jpg">
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-gutter-xl md:py-section flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b-2 border-light-outline pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-light-primary">Section 02 // Field Log</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface">
+                Open Source Experience
+              </h2>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-lg">
+
+            <!-- Exp 1: 0sec Labs -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-lg panel-shadow panel-interactive reveal-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+              <header class="lg:col-span-4 flex flex-col gap-gutter-sm border-b-2 lg:border-b-0 lg:border-r-2 border-light-outline-variant pb-gutter-md lg:pb-0 lg:pr-gutter-lg">
+                <span class="inline-flex self-start px-gutter-sm py-gutter-xs bg-accent text-on-accent border-2 border-light-outline font-label text-label-md uppercase">YC F26</span>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-light-on-surface">0sec Labs</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">Open Source Contributor</p>
+                <span class="font-label text-label-md uppercase text-light-on-surface-variant">Concurrency &amp; Lifecycle</span>
+              </header>
+              <ul class="lg:col-span-8 flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Fixed a cancellation race where queued subagent tasks could still be dispatched after session cancellation.</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Updated concurrent task handling to halt undispatched work, preserve completed results, and release unused leases.</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Added test coverage for pre-schedule cancellation, mid-execution cancellation, and lease cleanup.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Exp 2: Lucebox -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-lg panel-shadow panel-interactive reveal-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+              <header class="lg:col-span-4 flex flex-col gap-gutter-sm border-b-2 lg:border-b-0 lg:border-r-2 border-light-outline-variant pb-gutter-md lg:pb-0 lg:pr-gutter-lg">
+                <span class="inline-flex self-start px-gutter-sm py-gutter-xs bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-md uppercase">YC W27</span>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-light-on-surface">Lucebox</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">Open Source Contributor</p>
+                <span class="font-label text-label-md uppercase text-light-on-surface-variant">Inference Caching</span>
+              </header>
+              <ul class="lg:col-span-8 flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Resolved Qwen4Exp prefix caching failing under concurrent workloads when snapshot budget was insufficient.</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Implemented dynamic minimum checkpoint sizing, budget validation, and safe cache disabling when storage is unavailable.</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Added unit tests covering snapshot budget boundaries, concurrent clamping, and cache disablement.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Exp 3: Rowboat -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-lg panel-shadow panel-interactive reveal-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+              <header class="lg:col-span-4 flex flex-col gap-gutter-sm border-b-2 lg:border-b-0 lg:border-r-2 border-light-outline-variant pb-gutter-md lg:pb-0 lg:pr-gutter-lg">
+                <span class="inline-flex self-start px-gutter-sm py-gutter-xs bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline font-label text-label-md uppercase">YC S24</span>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-light-on-surface">Rowboat</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">Open Source Contributor</p>
+                <span class="font-label text-label-md uppercase text-light-on-surface-variant">Distributed Sync</span>
+              </header>
+              <ul class="lg:col-span-8 flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Improved Outlook &amp; Microsoft Graph rate-limit handling for background sync via shared Retry-After cooldowns.</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Added exponential backoff for unspecified throttling and coordinated cooldowns across mail, calendar, and contacts.</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">bolt</span>
+                  <span>Built comprehensive Outlook sync and rate-limit test suites verifying retry behavior and cooldown recovery.</span>
+                </li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Technical Arsenal & Education -->
+      <section id="arsenal" class="relative overflow-hidden border-b-2 border-light-outline bg-light-surface-container zine-grid">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzNXsx-cGo8Lp0BF_z4Dp97b9VaVhOveuxqWcVpScUHysRFMg--0186G0fSRPQmu1v48b8VmnqMiz7SCV1i_HZs2ZwvS8Sy9ijPPi2IUcmJaZ1_mN7yRNXJbhHqDYFPnxr0ygmszZ1aTIuOtmobhlk2XrXt-q8aNQKmgK0xjv1oYCx2Snys86bSi3m3_--Nhvi6MpkF07R3B96-jyLLtxeJtonyrocd9MnSiSWbf10aTziV_2riskHARSR_GrF" alt aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute right-0 bottom-0 w-96 scale-150 origin-bottom-right opacity-35 mix-blend-multiply z-0" data-stitch-original-src="170f0c39ca8d5ad6===../../images/sketch_daily_planet.jpg">
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+          <div class="bg-accent text-on-accent border-2 border-light-outline rounded-sm p-gutter-md tag-shadow flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md uppercase">Education</span>
+            <h2 class="font-headline text-headline-md uppercase">VIT Bhopal</h2>
+            <p class="font-label text-label-md uppercase">B.Tech CSE &#39;28</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md tag-shadow flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-md uppercase text-light-primary">Languages</h3>
+            <p class="font-label text-label-md text-light-on-surface">Java, TypeScript, JS, Python, SQL, C++</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md tag-shadow flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-md uppercase text-light-secondary">Backend</h3>
+            <p class="font-label text-label-md text-light-on-surface">Spring Boot, Security, PostgreSQL, Redis, MySQL</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md tag-shadow flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-md uppercase text-light-primary">Frontend</h3>
+            <p class="font-label text-label-md text-light-on-surface">React, Tailwind, Zustand, TanStack Query</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-gutter-md tag-shadow flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-md uppercase text-light-secondary">AI &amp; Infra</h3>
+            <p class="font-label text-label-md text-light-on-surface">RAG, Embeddings, AST, Gemini, Docker</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: Interactive Contact Form with Comic Book Speech Bubbles -->
+      <section id="contact" class="relative overflow-hidden bg-light-primary-container text-light-on-primary-container zine-grid-dark">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5I59It4CZ8a02tqaFxkuotlN8upb6fB5CZ7BJCw_NhUrntKzun9nJU9PNl15GcYqLQY8DIcc8SHtKhJhd5pdohQouGq3kh_zsDb7AByalXHPszXaqjfrHCNZJzhxVjg2v6wWIF9AApF6C8jTinZ6dYRXd83NPdsejW25eI7nTrt9tX7Ga_VE_eD2Kqz9NYTjr_YYHKngTFhORVXHYQBg04V1LKGY25Pis5cNpdI4Qm8ZTRrLsDL9WL7tIKchv6Vqr8w" alt aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute left-0 bottom-0 w-96 scale-150 origin-bottom-left invert opacity-20 mix-blend-screen z-0" data-stitch-original-src="170c1712e047565c===../../images/sketch_metropolis_globe.jpg">
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-gutter-xl md:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-gutter-sm py-gutter-xs bg-accent text-on-accent border-2 border-light-outline font-label text-label-md uppercase tag-shadow">Section 03 // Daily Planet Dispatch</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-primary-container">
+                Let&#39;s Build Something Fast
+              </h2>
+            </div>
+            <p class="font-body text-body-lg text-light-on-primary-container max-w-prose">
+              Open to software engineering internships, backend &amp; AI tooling collaborations, and ambitious open-source work.
+            </p>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <a href="mailto:gaurang24kishore@gmail.com" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm btn-shadow font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">mail</span>
+                  <span>gaurang24kishore@gmail.com</span>
+                </a>
+                <button id="footer-copy-email" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-accent text-on-accent border-2 border-light-outline rounded-sm btn-shadow font-label text-label-md uppercase">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                  <span>Copy</span>
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                <a href="tel:+917451012551" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+                  <span>+91-7451012551</span>
+                </a>
+                <a href="https://github.com/gaurang2456" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span>GitHub</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+                </a>
+                <a href="https://www.linkedin.com/in/gaurang-kishore-967514330/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span>LinkedIn</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+                </a>
+                <a href="https://leetcode.com/u/Gaurang2456/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span>LeetCode</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+                </a>
+                <a href="../../uploads/resume-16c773.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-accent text-on-accent border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase">
+                  <span>Resume PDF</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">description</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Dispatch Form with Comic Speech Bubble -->
+          <div class="lg:col-span-6 bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline rounded-sm p-gutter-lg panel-shadow flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div id="comic-bubble" class="speech-bubble bg-accent text-on-accent border-2 border-light-outline rounded-sm px-gutter-md py-gutter-sm tag-shadow w-full">
+                <p id="comic-bubble-text" class="font-label text-label-md uppercase">
+                  HEY! DROP YOUR SIGNAL — I READ EVERY DISPATCH.
+                </p>
+              </div>
+              <span class="shrink-0 inline-flex items-center justify-center w-10 h-10 bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline rounded-sm tag-shadow font-headline text-headline-md uppercase">
+                GK
+              </span>
+            </div>
+            <h3 class="font-headline text-headline-md uppercase">Send a Direct Dispatch</h3>
+            <form id="contact-form" class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="sender-name" class="font-label text-label-md uppercase">Your Name</label>
+                <input id="sender-name" type="text" required placeholder="Lois Lane / Engineering Lead" class="w-full px-gutter-md py-gutter-sm bg-light-surface border-2 border-light-outline rounded-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus:border-light-primary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="sender-email" class="font-label text-label-md uppercase">Email Address</label>
+                <input id="sender-email" type="email" required placeholder="you@company.com" class="w-full px-gutter-md py-gutter-sm bg-light-surface border-2 border-light-outline rounded-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus:border-light-primary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="sender-message" class="font-label text-label-md uppercase">Message</label>
+                <textarea id="sender-message" rows="3" required placeholder="Tell me about the role, system, or idea..." class="w-full px-gutter-md py-gutter-sm bg-light-surface border-2 border-light-outline rounded-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus:border-light-primary"></textarea>
+              </div>
+              <button type="submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline rounded-sm btn-shadow">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Transmit Message</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              </button>
+              <p id="form-status" class="hidden font-label text-label-md uppercase text-light-primary pt-gutter-xs">
+                Dispatch queued — reach me anytime at gaurang24kishore@gmail.com.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t-2 border-light-outline">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md uppercase">GAURANG KISHORE // KRYPTON PUNK EDITION 2025</span>
+        <span class="font-label text-label-md uppercase text-accent">BUILT WITH STEEL &amp; INK</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const email = 'gaurang24kishore@gmail.com';
+      function handleCopy(btn) {
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(email);
+            }
+          } catch (e) {}
+          const label = btn.querySelector('span:last-child');
+          if (label) {
+            const prev = label.textContent;
+            label.textContent = 'COPIED!';
+            setTimeout(function () { label.textContent = prev; }, 1600);
+          }
+        });
+      }
+      handleCopy(document.getElementById('nav-copy-email'));
+      handleCopy(document.getElementById('footer-copy-email'));
+
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.project-card');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.setAttribute('data-component-id', active ? 'chip-filter-active' : 'chip-filter');
+            if (active) {
+              c.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface');
+              c.classList.add('bg-accent', 'text-on-accent', 'tag-shadow');
+            } else {
+              c.classList.remove('bg-accent', 'text-on-accent', 'tag-shadow');
+              c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface');
+            }
+          });
+          cards.forEach(function (card) {
+            const cats = (card.getAttribute('data-category') || '').split(' ');
+            if (filter === 'all' || cats.includes(filter)) {
+              card.classList.remove('hidden', 'panel-pop');
+              void card.offsetWidth;
+              card.classList.add('panel-pop');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('form-status');
+      const bubble = document.getElementById('comic-bubble');
+      const bubbleText = document.getElementById('comic-bubble-text');
+      const nameInput = document.getElementById('sender-name');
+      const emailInput = document.getElementById('sender-email');
+      const msgInput = document.getElementById('sender-message');
+
+      function setBubble(msg, isSent) {
+        if (!bubble || !bubbleText) return;
+        bubbleText.textContent = msg;
+        if (isSent) {
+          bubble.classList.remove('bg-accent', 'text-on-accent');
+          bubble.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'speech-sent');
+        } else {
+          bubble.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container', 'speech-sent');
+          bubble.classList.add('bg-accent', 'text-on-accent');
+        }
+      }
+
+      if (nameInput) {
+        nameInput.addEventListener('input', function () {
+          const val = nameInput.value.trim();
+          setBubble(val ? 'NICE TO MEET YOU, ' + val.toUpperCase() + '! WHAT ARE WE BUILDING?' : 'WHO IS TRANSMITTING? DROP YOUR NAME!', false);
+        });
+        nameInput.addEventListener('focus', function () {
+          if (!nameInput.value.trim()) setBubble('WHO IS TRANSMITTING? DROP YOUR NAME!', false);
+        });
+      }
+      if (emailInput) {
+        emailInput.addEventListener('focus', function () {
+          const val = emailInput.value.trim();
+          setBubble(val ? 'GOT IT — REPLYING TO ' + val.toUpperCase() + '.' : 'DROP YOUR EMAIL SO I CAN SIGNAL BACK!', false);
+        });
+      }
+      if (msgInput) {
+        msgInput.addEventListener('focus', function () {
+          setBubble('TRANSMISSION READY! TELL ME ABOUT THE ROLE OR IDEA.', false);
+        });
+      }
+
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          setBubble('BOOM! DISPATCH TRANSMITTED — TALK SOON!', true);
+          form.reset();
+        });
+      }
+
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealEls = document.querySelectorAll('.reveal-panel');
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('panel-pop');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+
+      const heroPanel = document.getElementById('hero-panel');
+      if (heroPanel && !prefersReduced) {
+        heroPanel.addEventListener('mousemove', function (e) {
+          const rect = heroPanel.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          heroPanel.style.transform = 'perspective(900px) rotateY(' + (x * 6).toFixed(2) + 'deg) rotateX(' + (-y * 6).toFixed(2) + 'deg) translate(-3px, -3px)';
+        });
+        heroPanel.addEventListener('mouseleave', function () {
+          heroPanel.style.transform = '';
+        });
+      }
+
+      const supergirl = document.getElementById('supergirl-sketch');
+      const supergirlToast = document.getElementById('supergirl-toast');
+      const superman = document.getElementById('superman-sketch');
+      const supermanToast = document.getElementById('superman-toast');
+      let duoTimer = null;
+
+      function triggerKryptonDuoEasterEgg() {
+        if (supergirl) {
+          supergirl.classList.remove('supergirl-flyby');
+          void supergirl.offsetWidth;
+          if (!prefersReduced) {
+            supergirl.classList.add('supergirl-flyby');
+          }
+        }
+        if (superman) {
+          superman.classList.remove('superman-flyby');
+          void superman.offsetWidth;
+          if (!prefersReduced) {
+            superman.classList.add('superman-flyby');
+          }
+        }
+        if (supergirlToast) supergirlToast.classList.remove('hidden');
+        if (supermanToast) supermanToast.classList.remove('hidden');
+        if (duoTimer) clearTimeout(duoTimer);
+        duoTimer = setTimeout(function () {
+          if (supergirlToast) supergirlToast.classList.add('hidden');
+          if (supermanToast) supermanToast.classList.add('hidden');
+        }, 1400);
+      }
+
+      if (supergirl) {
+        supergirl.addEventListener('click', triggerKryptonDuoEasterEgg);
+      }
+      if (superman) {
+        superman.addEventListener('click', triggerKryptonDuoEasterEgg);
+      }
+    })();
+  </script>
+
+
+</body></html>
