@@ -33,6 +33,8 @@ export interface ExperienceItem {
   company: string;
   role: string;
   focus: string;
+  prUrl: string;
+  prLabel: string;
   bulletTone: 'primary' | 'secondary';
   bullets: string[];
 }
@@ -92,8 +94,8 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['TypeScript', 'AST Analysis', 'Embeddings'],
     imageUrl: PORTFOLIO_IMAGES.codeGraph,
     imageAlt: 'Illustration of CodeGraph AST repository dependency graph',
-    liveUrl: 'https://code-graph-ivory.vercel.app/',
-    githubUrl: 'https://github.com/gaurang2456/CodeGraph',
+    liveUrl: 'https://code-graph-agent.vercel.app/',
+    githubUrl: 'https://github.com/gaurang2456/Nodal',
   },
   {
     id: 'voyager',
@@ -111,7 +113,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Spring Boot 3', 'React + TS', 'Gemini API'],
     imageUrl: PORTFOLIO_IMAGES.voyager,
     imageAlt: 'Illustration of Voyager AI-powered travel route map',
-    liveUrl: 'https://voyager-3pd4.vercel.app/',
+    liveUrl: 'https://voyager-expedition.vercel.app/',
     githubUrl: 'https://github.com/gaurang2456/Voyager',
   },
   {
@@ -130,7 +132,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Spring Boot 3', 'Redis', 'Docker'],
     imageUrl: PORTFOLIO_IMAGES.snip,
     imageAlt: 'Illustration of SNIP Redis-cached URL management platform',
-    liveUrl: 'https://snip-delta-two.vercel.app/',
+    liveUrl: 'https://snip-short.vercel.app/',
     githubUrl: 'https://github.com/gaurang2456/SNIP',
   },
 ];
@@ -143,6 +145,8 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: '0sec Labs',
     role: 'Open Source Contributor',
     focus: 'Concurrency & Lifecycle',
+    prUrl: 'https://github.com/0sec-labs/0security/pull/235',
+    prLabel: 'PR #235',
     bulletTone: 'secondary',
     bullets: [
       'Fixed a cancellation race where queued subagent tasks could still be dispatched after session cancellation.',
@@ -157,6 +161,8 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: 'Lucebox',
     role: 'Open Source Contributor',
     focus: 'Inference Caching',
+    prUrl: 'https://github.com/Luce-Org/lucebox/pull/942',
+    prLabel: 'PR #942',
     bulletTone: 'primary',
     bullets: [
       'Resolved Qwen4Exp prefix caching failing under concurrent workloads when snapshot budget was insufficient.',
@@ -171,6 +177,8 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: 'Rowboat',
     role: 'Open Source Contributor',
     focus: 'Distributed Sync',
+    prUrl: 'https://github.com/rowboatlabs/rowboat/pull/1156',
+    prLabel: 'PR #1156',
     bulletTone: 'secondary',
     bullets: [
       'Improved Outlook & Microsoft Graph rate-limit handling for background sync via shared Retry-After cooldowns.',

@@ -66,11 +66,25 @@ export const ExperienceSection: React.FC<ExperienceSectionProps> = ({ isActive }
                 className="bg-light-surface-container-lowest border-2 border-light-outline rounded-sm p-4 lg:px-5 lg:py-4 panel-shadow panel-interactive reveal-panel grid grid-cols-1 lg:grid-cols-12 gap-4 items-center"
               >
                 <header className="lg:col-span-4 flex flex-col gap-1 border-b-2 lg:border-b-0 lg:border-r-2 border-light-outline-variant pb-3 lg:pb-0 lg:pr-gutter-lg">
-                  <span
-                    className={`inline-flex self-start px-gutter-sm py-gutter-xs border-2 border-light-outline font-label text-label-md uppercase ${cohortClasses}`}
-                  >
-                    {exp.cohort}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-gutter-sm">
+                    <span
+                      className={`inline-flex self-start px-gutter-sm py-gutter-xs border-2 border-light-outline font-label text-label-md uppercase ${cohortClasses}`}
+                    >
+                      {exp.cohort}
+                    </span>
+                    <a
+                      href={exp.prUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${exp.company} pull request ${exp.prLabel}`}
+                      className="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-light-surface text-light-on-surface border-2 border-light-outline rounded-sm tag-shadow font-label text-label-md uppercase hover:bg-accent hover:text-on-accent transition-colors duration-state-change"
+                    >
+                      <span>{exp.prLabel}</span>
+                      <span className="material-symbols-outlined text-label-lg" aria-hidden="true">
+                        north_east
+                      </span>
+                    </a>
+                  </div>
                   <h3 className="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-light-on-surface">
                     {exp.company}
                   </h3>

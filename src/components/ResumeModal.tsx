@@ -143,7 +143,15 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 <div key={exp.id} className="flex flex-col gap-gutter-xs">
                   <div className="flex flex-wrap items-baseline justify-between gap-gutter-xs">
                     <span className="font-title text-title-md text-light-on-surface">
-                      {exp.company} ({exp.cohort}) — {exp.role}
+                      {exp.company} ({exp.cohort}) — {exp.role}{' '}
+                      <a
+                        href={exp.prUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline text-light-primary font-label text-label-md"
+                      >
+                        [{exp.prLabel}]
+                      </a>
                     </span>
                     <span className="font-label text-label-md uppercase text-light-secondary">
                       {exp.focus}
