@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <pattern id="cg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#111111" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+    <pattern id="cg-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#0052A5" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <!-- Newsprint Base -->
+  <rect width="800" height="450" fill="#FBF7EC"/>
+  <rect width="800" height="450" fill="url(#cg-grid)"/>
+
+  <!-- Comic Corner Halftone Accent -->
+  <polygon points="0,0 280,0 190,450 0,450" fill="url(#cg-dots)"/>
+  <polygon points="560,0 800,0 800,450 650,450" fill="#0052A5" fill-opacity="0.07"/>
+
+  <!-- Semantic Vector Search Radar Rings -->
+  <g transform="translate(405, 232)" fill="none" stroke="#0052A5" stroke-dasharray="8 6">
+    <circle r="168" stroke-width="2" stroke-opacity="0.35"/>
+    <circle r="118" stroke-width="2.5" stroke-opacity="0.5"/>
+    <circle r="68" stroke-width="2" stroke-opacity="0.7" stroke="#D91E2A"/>
+  </g>
+
+  <!-- Diagonal Comic Speed Rays -->
+  <g stroke="#111111" stroke-width="1.5" stroke-opacity="0.15">
+    <line x1="20" y1="30" x2="120" y2="95"/>
+    <line x1="40" y1="15" x2="135" y2="75"/>
+    <line x1="780" y1="420" x2="670" y2="355"/>
+    <line x1="760" y1="435" x2="655" y2="372"/>
+  </g>
+
+  <!-- AST Dependency Edges -->
+  <g fill="none" stroke="#111111" stroke-width="3.5" stroke-linecap="round">
+    <path d="M 192 126 C 265 126, 285 225, 342 225"/>
+    <path d="M 192 320 C 265 320, 285 240, 342 240"/>
+    <path d="M 468 225 C 535 225, 545 122, 608 122"/>
+    <path d="M 468 232 L 608 232" stroke="#D91E2A" stroke-width="4"/>
+    <path d="M 468 242 C 535 242, 545 338, 608 338"/>
+  </g>
+
+  <!-- Edge Signal Pulses -->
+  <circle cx="272" cy="175" r="7" fill="#F8C300" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="538" cy="232" r="7" fill="#D91E2A" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="535" cy="168" r="6" fill="#0052A5" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="272" cy="285" r="6" fill="#0052A5" stroke="#111111" stroke-width="2.5"/>
+
+  <!-- Left Input Node 1: GitHub Repo -->
+  <g transform="translate(56, 86)">
+    <rect x="6" y="6" width="136" height="80" rx="3" fill="#111111"/>
+    <rect width="136" height="80" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+    <rect width="136" height="24" fill="#0052A5" stroke="#111111" stroke-width="3"/>
+    <text x="12" y="16" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">REPO // SRC</text>
+    <rect x="14" y="38" width="76" height="7" fill="#111111"/>
+    <rect x="14" y="52" width="102" height="6" fill="#D91E2A"/>
+    <rect x="14" y="64" width="58" height="6" fill="#111111" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Left Input Node 2: Embeddings -->
+  <g transform="translate(56, 280)">
+    <rect x="6" y="6" width="136" height="80" rx="3" fill="#111111"/>
+    <rect width="136" height="80" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+    <rect width="136" height="24" fill="#F8C300" stroke="#111111" stroke-width="3"/>
+    <text x="12" y="16" font-family="monospace" font-size="11" font-weight="700" fill="#111111">VEC // EMBED</text>
+    <g transform="translate(14, 38)">
+      <rect x="0" y="0" width="16" height="28" fill="#0052A5" stroke="#111111" stroke-width="2"/>
+      <rect x="22" y="10" width="16" height="18" fill="#D91E2A" stroke="#111111" stroke-width="2"/>
+      <rect x="44" y="4" width="16" height="24" fill="#F8C300" stroke="#111111" stroke-width="2"/>
+      <rect x="66" y="14" width="16" height="14" fill="#0052A5" stroke="#111111" stroke-width="2"/>
+      <rect x="88" y="2" width="16" height="26" fill="#111111"/>
+    </g>
+  </g>
+
+  <!-- Center Hero Node: AST Engine Diamond Badge -->
+  <g transform="translate(342, 174)">
+    <rect x="8" y="8" width="126" height="116" rx="4" fill="#111111"/>
+    <rect width="126" height="116" rx="4" fill="#D91E2A" stroke="#111111" stroke-width="3.5"/>
+    <polygon points="63,14 108,42 92,98 34,98 18,42" fill="#F8C300" stroke="#111111" stroke-width="3"/>
+    <!-- Code brackets inside shield -->
+    <path d="M 49 48 L 37 59 L 49 70" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="square"/>
+    <path d="M 77 48 L 89 59 L 77 70" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="square"/>
+    <line x1="68" y1="43" x2="58" y2="75" stroke="#D91E2A" stroke-width="4" stroke-linecap="round"/>
+    <text x="63" y="111" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#FFFFFF">AST CORE</text>
+  </g>
+
+  <!-- Right Output Nodes -->
+  <g transform="translate(608, 84)">
+    <rect x="6" y="6" width="138" height="72" rx="3" fill="#111111"/>
+    <rect width="138" height="72" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+    <circle cx="24" cy="24" r="9" fill="#0052A5" stroke="#111111" stroke-width="2.5"/>
+    <text x="42" y="28" font-family="monospace" font-size="11" font-weight="700" fill="#111111">CALL GRAPH</text>
+    <rect x="14" y="44" width="110" height="8" fill="#F8C300" stroke="#111111" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(608, 196)">
+    <rect x="6" y="6" width="138" height="72" rx="3" fill="#111111"/>
+    <rect width="138" height="72" rx="3" fill="#0052A5" stroke="#111111" stroke-width="3"/>
+    <circle cx="24" cy="24" r="9" fill="#F8C300" stroke="#111111" stroke-width="2.5"/>
+    <text x="42" y="28" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">BLAST MAP</text>
+    <rect x="14" y="44" width="76" height="8" fill="#FFFFFF"/>
+    <rect x="96" y="44" width="28" height="8" fill="#D91E2A" stroke="#111111" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(608, 304)">
+    <rect x="6" y="6" width="138" height="72" rx="3" fill="#111111"/>
+    <rect width="138" height="72" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+    <circle cx="24" cy="24" r="9" fill="#D91E2A" stroke="#111111" stroke-width="2.5"/>
+    <text x="42" y="28" font-family="monospace" font-size="11" font-weight="700" fill="#111111">SYMBOL RAG</text>
+    <rect x="14" y="44" width="92" height="8" fill="#111111"/>
+  </g>
+
+  <!-- Top Comic Issue Strip -->
+  <g transform="translate(26, 22)">
+    <rect x="4" y="4" width="218" height="30" fill="#111111"/>
+    <rect width="218" height="30" fill="#F8C300" stroke="#111111" stroke-width="2.5"/>
+    <text x="12" y="20" font-family="monospace" font-size="12" font-weight="700" fill="#111111">CODEGRAPH // AST ENGINE</text>
+  </g>
+</svg>

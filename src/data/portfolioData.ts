@@ -1,3 +1,14 @@
+import codeGraphImg from '../assets/images/codegraph_illustration.svg';
+import dailyPlanetImg from '../assets/images/daily_planet_sketch_1795847909009.jpg';
+import heroKryptonPunkImg from '../assets/images/hero_krypton_punk_1795847902215.jpg';
+import jimmyOlsenImg from '../assets/images/jimmy_olsen_sketch_1795847906088.jpg';
+import metropolisGlobeImg from '../assets/images/metropolis_globe_watermark.svg';
+import perryWhiteImg from '../assets/images/perry_white_sketch_1795847906090.jpg';
+import snipImg from '../assets/images/snip_illustration.svg';
+import supergirlSketchImg from '../assets/images/supergirl_sketch_1795847905190.jpg';
+import supermanKryptoImg from '../assets/images/superman_krypto_sketch_1795847905273.jpg';
+import voyagerImg from '../assets/images/voyager_illustration.svg';
+
 export type ProjectCategory = 'all' | 'ai' | 'fullstack';
 
 export interface ProjectItem {
@@ -34,26 +45,16 @@ export interface ArsenalCard {
 }
 
 export const PORTFOLIO_IMAGES = {
-  metropolisGlobe:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC5I59It4CZ8a02tqaFxkuotlN8upb6fB5CZ7BJCw_NhUrntKzun9nJU9PNl15GcYqLQY8DIcc8SHtKhJhd5pdohQouGq3kh_zsDb7AByalXHPszXaqjfrHCNZJzhxVjg2v6wWIF9AApF6C8jTinZ6dYRXd83NPdsejW25eI7nTrt9tX7Ga_VE_eD2Kqz9NYTjr_YYHKngTFhORVXHYQBg04V1LKGY25Pis5cNpdI4Qm8ZTRrLsDL9WL7tIKchv6Vqr8w',
-  heroKryptonPunk:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBJiK4iX3JanPbKPksvmeSxpIBsCLKP2kFZJ9GKHGSO3ROVoK4-QFSX4McZtUPFS3KxHRNEJeCnNk61eN9TpfBGuyMi_vqzHL0LN1-QRdrDMJ-VMHzCz7wIMQB8NXKzNp5Xc-IGjcgsvBIW7NXQVACzi02cPjWHci6huzcOKzH7cNVSy9mlTYVIRnyb4v8961nfiHtE2ihBBpmlcIMTkUAw5DihyiRpqxMR_RU52wHYaibOr5NHLe4fmxgLsQ',
-  supermanKrypto:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC9MEkQFUiJLyDd4Erf13uvrlB9zmd2uHpf33Co-tocaT7HM6QpJfqMbnohYUOkeGXBeHLZO4GkTEDNtGajRUqzU5LBId3o4nU6vQyHPHu_Sl0Wws1sCtISscUYz46oxpbK071J-tELGqf8JRT_a_TbXEItdFTe0CSvX47dnsQJ2buEbJin2A3WqEMgjLcZkowCSzI7ySooWyXdbAK_pAiCKfNCudepmIhZxfDskAGVpEck5JmLr-uOzRXgUX2B3h1z',
-  supergirlSketch:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCJ946sGVAfTStGONyTIv2gusrEHLhtwwl3la7eXm4TR4M56WBOn_HqXL_MTvRx91oIztCaGjTVBZEPRAuwErxBQssKf_IPk6Ay2U_NkGa4rBWJlpLABCrpEjM6rWruVnXkTTFxIdthK6kCffeXvf3pxwgbrsT-DL5kAAIWTJW90gKpVeOBmEIJA2sLkxrIuypoZgqe0XUbeSINBDzbZT2AaR6bVlCG8-N8yiWp-e7J_RQ4jw8ZEICZbrVEjrhq',
-  codeGraph:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAu1ysLhon-2J1Q3csughLaoVY0F5YoNVR4EesrKmpWhwnvJ0m5ldIWHjYqKI-Vy7bRjOCfQ5iZwTfODTY7t0-_mqWF2Kk-FwbAFkpvr9JGmJqD1UT-vJlP5QF_Y3I9knj6UUzYGCFZeM-tYrVG7L8mMwYQuJbHvXUnm3wANtwmiDESQ-_hG_4APhyCqLQDRS3eYaBzQEcQSktea5olj4312OeGB3loLTBas4e16LytREZjabFyfEOuc2dB',
-  voyager:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB5pJRQ9qPeD-saIXZ87dNjqgQgpPfMxyEGpSVcBr7huV3MysMTV_EzKnXqVOXDWGII9Bm4hsvZ3386WBosXiZof-hBBoSyQORJMbDR2XTmoySPu8CGzgY1UM-FPtQCuSijEA_3fTgPydid3peU6ofnArnAipiAHVLFReQGRwob6posLNQWLersEVD5_QH5-w7VmTsoSxfLqUVtvK_LiguiOqq9YkjYIMvXO5tf60Eo7ZHUxW7b15KQHME',
-  snip:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCqYZg9A7vP3M2GS5Bu4UzKWFotVBiTX1uyZza85CQHQ-moK8l9UZOJ_lYliGNWRF4CG-S63U7-99h2Elk89EtESysNPF5Dj2QKoh31ZTSKkwJtJtHL06CkOigxZh_y9dutLfQuvIXMORlBGCVUrQLqeAcy6r8eNuv3wyG-fWY3QM2Ct8QcxnI9Dc_VjniTpmLLDSmS2fW2MQJ2IWE8LGzmSOH067B6SxIyGE10YvBpj1gZOCLo6g',
-  jimmyOlsen:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCh5RifEBgBzKKsFpPmEkyEQLyImPtxziY1CTpUxmNmvpK8xvZdL17X8xRq4L2B4HzNT1CZs9waBv5CINAr2olcmLtZRl37GWpW-YZpHnt7yk6qwolodEhwG94lv1gVqFJeWQ0dxbl87zyhCyndm_ez3cLjwW6_lBY7xPyhLKzGiUWeOW_6ZH7Wcx1x7dtyux93va7-GsSEOJmchHc9HdCTrvBdxQYQ6QSLdto56InD0g8l7HqzKE2W6LLR1Q',
-  dailyPlanet:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDzNXsx-cGo8Lp0BF_z4Dp97b9VaVhOveuxqWcVpScUHysRFMg--0186G0fSRPQmu1v48b8VmnqMiz7SCV1i_HZs2ZwvS8Sy9ijPPi2IUcmJaZ1_mN7yRNXJbhHqDYFPnxr0ygmszZ1aTIuOtmobhlk2XrXt-q8aNQKmgK0xjv1oYCx2Snys86bSi3m3_--Nhvi6MpkF07R3B96-jyLLtxeJtonyrocd9MnSiSWbf10aTziV_2riskHARSR_GrF',
-  perryWhite:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBevauU7tB4w3vXVOBajlOphbLwdXEnKMtzmwgw1QCnOeHCN9OURbUmVTKisDkAkire5tkLAbc3juuXzs6zwvbzLRbv_p1Eah_-8jWT3ZxOhCQZ1fHIXt1u93u_FrQqM4Np6VdXVGXqUUQbBuaJmVzOAx7_wlS441yJvB92v7HWO-cW7jVOYUjxWRBLb5-LIg0vhVuAhyp0Z-IT0rEcJKc-OZWrBtlswNR27MZRGEvMyGtADNkeFg6iSe_m27w',
+  metropolisGlobe: metropolisGlobeImg,
+  heroKryptonPunk: heroKryptonPunkImg,
+  supermanKrypto: supermanKryptoImg,
+  supergirlSketch: supergirlSketchImg,
+  codeGraph: codeGraphImg,
+  voyager: voyagerImg,
+  snip: snipImg,
+  jimmyOlsen: jimmyOlsenImg,
+  dailyPlanet: dailyPlanetImg,
+  perryWhite: perryWhiteImg,
 } as const;
 
 export const CONTACT_INFO = {
