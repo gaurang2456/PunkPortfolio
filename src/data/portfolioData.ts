@@ -94,8 +94,8 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['TypeScript', 'AST Analysis', 'Embeddings'],
     imageUrl: PORTFOLIO_IMAGES.codeGraph,
     imageAlt: 'Illustration of CodeGraph AST repository dependency graph',
-    liveUrl: 'https://code-graph-agent.vercel.app/',
-    githubUrl: 'https://github.com/gaurang2456/Nodal',
+    liveUrl: 'https://codegraph-agent.vercel.app/',
+    githubUrl: 'https://github.com/gaurang2456/Codegraph',
   },
   {
     id: 'voyager',
