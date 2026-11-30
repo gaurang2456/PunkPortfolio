@@ -11,14 +11,24 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
+  const [botcheck, setBotcheck] = useState('');
   const [bubbleText, setBubbleText] = useState(
     'HEY! DROP YOUR SIGNAL — I READ EVERY DISPATCH.'
   );
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSent, setIsSent] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [submittedRecord, setSubmittedRecord] = useState<{
     name: string;
     email: string;
+    message: string;
   } | null>(null);
+
+  const buildMailtoHref = (senderName: string, senderEmail: string, senderMessage: string) => {
+    const subject = `Portfolio Dispatch from ${senderName || 'Visitor'}`;
+    const body = `From: ${senderName || 'Visitor'} (${senderEmail || 'no email provided'})\n\n${senderMessage}`;
+    return `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  };
 
   const handleCopyEmail = async () => {
     try {
@@ -65,14 +75,90 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
     setBubbleText('TRANSMISSION READY! TELL ME ABOUT THE ROLE OR IDEA.');
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmittedRecord({ name: name.trim(), email: email.trim() });
-    setIsSent(true);
-    setBubbleText('BOOM! DISPATCH TRANSMITTED — TALK SOON!');
-    setName('');
-    setEmail('');
-    setMessage('');
+    if (isSubmitting || botcheck) return;
+
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+    const trimmedMessage = message.trim();
+    if (!trimmedName || !trimmedEmail || !trimmedMessage) return;
+
+    const formspreeEndpoint = import.meta.env.VITE_FORMSPREE_ENDPOINT?.trim() || '';
+    const web3FormsKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY?.trim() || '';
+
+    if (!formspreeEndpoint && !web3FormsKey) {
+      setIsSent(false);
+      setSubmittedRecord({ name: trimmedName, email: trimmedEmail, message: trimmedMessage });
+      setErrorMessage(
+        'Direct relay is not configured yet — send via your mail client below or copy my email.'
+      );
+      setBubbleText('RELAY OFFLINE — SEND VIA YOUR MAIL CLIENT BELOW!');
+      return;
+    }
+
+    setIsSubmitting(true);
+    setErrorMessage(null);
+    setIsSent(false);
+    setBubbleText('TRANSMITTING SIGNAL TO METROPOLIS...');
+
+    try {
+      const endpoint = formspreeEndpoint || 'https://api.web3forms.com/submit';
+      const payload = formspreeEndpoint
+        ? {
+            name: trimmedName,
+            email: trimmedEmail,
+            message: trimmedMessage,
+            _subject: `Portfolio Dispatch from ${trimmedName}`,
+          }
+        : {
+            access_key: web3FormsKey,
+            name: trimmedName,
+            email: trimmedEmail,
+            message: trimmedMessage,
+            subject: `Portfolio Dispatch from ${trimmedName}`,
+            from_name: trimmedName,
+            replyto: trimmedEmail,
+            botcheck: false,
+          };
+
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify(payload),
+      });
+
+      const data = (await response.json().catch(() => null)) as {
+        success?: boolean;
+        message?: string;
+        errors?: { message?: string }[];
+      } | null;
+
+      if (!response.ok || (!formspreeEndpoint && data?.success === false)) {
+        const apiError =
+          data?.message || data?.errors?.[0]?.message || `Request failed (${response.status})`;
+        throw new Error(apiError);
+      }
+
+      setSubmittedRecord({ name: trimmedName, email: trimmedEmail, message: trimmedMessage });
+      setIsSent(true);
+      setBubbleText('BOOM! DISPATCH TRANSMITTED — TALK SOON!');
+      setName('');
+      setEmail('');
+      setMessage('');
+    } catch (err) {
+      const fallbackError =
+        err instanceof Error ? err.message : 'Unable to send dispatch right now.';
+      setIsSent(false);
+      setSubmittedRecord({ name: trimmedName, email: trimmedEmail, message: trimmedMessage });
+      setErrorMessage(`${fallbackError} — you can retry or use the mail client link below.`);
+      setBubbleText('SIGNAL INTERFERENCE! RETRY OR USE DIRECT MAIL.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -214,6 +300,16 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
           <h3 className="font-headline text-headline-md uppercase">Send a Direct Dispatch</h3>
 
           <form id="contact-form" onSubmit={handleSubmit} className="flex flex-col gap-3">
+            <input
+              type="text"
+              name="botcheck"
+              value={botcheck}
+              onChange={(e) => setBotcheck(e.target.value)}
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              className="hidden"
+            />
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="flex flex-col gap-gutter-xs">
                 <label htmlFor="sender-name" className="font-label text-label-md uppercase">
@@ -266,31 +362,46 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
 
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline rounded-sm btn-shadow cursor-pointer"
+              disabled={isSubmitting}
+              className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline rounded-sm btn-shadow cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
             >
-              <span className="font-label text-label-lg uppercase">Transmit Message</span>
+              <span className="font-label text-label-lg uppercase">
+                {isSubmitting ? 'Transmitting...' : 'Transmit Message'}
+              </span>
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-                send
+                {isSubmitting ? 'sync' : 'send'}
               </span>
             </button>
 
-            {submittedRecord && (
+            {isSent && submittedRecord && (
               <div
                 id="form-status"
                 role="status"
                 className="p-gutter-sm bg-light-surface border-2 border-light-outline rounded-sm font-label text-label-md uppercase text-light-primary flex flex-col gap-gutter-xs"
               >
                 <span>
-                  Dispatch queued from {submittedRecord.name} ({submittedRecord.email}) — reach me
-                  anytime at {CONTACT_INFO.email}.
+                  Dispatch delivered from {submittedRecord.name} ({submittedRecord.email}) to{' '}
+                  {CONTACT_INFO.email}.
                 </span>
+              </div>
+            )}
+
+            {errorMessage && (
+              <div
+                id="form-error"
+                role="alert"
+                className="p-gutter-sm bg-light-surface border-2 border-light-secondary rounded-sm font-label text-label-md uppercase text-light-secondary flex flex-col gap-gutter-xs"
+              >
+                <span>{errorMessage}</span>
                 <a
-                  href={`mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(
-                    `Portfolio Dispatch from ${submittedRecord.name}`
-                  )}`}
-                  className="underline text-light-secondary hover:text-light-primary self-start"
+                  href={buildMailtoHref(
+                    submittedRecord?.name || name.trim(),
+                    submittedRecord?.email || email.trim(),
+                    submittedRecord?.message || message.trim()
+                  )}
+                  className="underline text-light-primary hover:text-light-secondary self-start"
                 >
-                  Open in default mail client →
+                  Open pre-filled mail client →
                 </a>
               </div>
             )}
