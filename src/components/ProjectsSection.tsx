@@ -1,6 +1,5 @@
-import React, { useRef, useState } from 'react';
+import React, { useState } from 'react';
 import {
-  PORTFOLIO_IMAGES,
   ProjectCategory,
   ProjectItem,
   PROJECTS,
@@ -23,20 +22,6 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
   onSelectProject,
 }) => {
   const [activeFilter, setActiveFilter] = useState<ProjectCategory>('all');
-  const [flybyActive, setFlybyActive] = useState(false);
-  const [flybyKey, setFlybyKey] = useState(0);
-  const timerRef = useRef<number | null>(null);
-
-  const triggerKryptonDuoEasterEgg = () => {
-    setFlybyKey((k) => k + 1);
-    setFlybyActive(true);
-    if (timerRef.current) {
-      window.clearTimeout(timerRef.current);
-    }
-    timerRef.current = window.setTimeout(() => {
-      setFlybyActive(false);
-    }, 1400);
-  };
 
   const visibleProjects = PROJECTS.filter((project) =>
     activeFilter === 'all' ? true : project.categories.includes(activeFilter)
@@ -49,62 +34,6 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
       data-active={isActive ? 'true' : 'false'}
       className="section-stage lg:min-h-full lg:snap-start lg:snap-always relative overflow-hidden border-b-2 border-light-outline bg-light-surface-container-low zine-grid flex flex-col justify-center"
     >
-      {/* Superman & Krypto Easter Egg */}
-      <button
-        type="button"
-        onClick={triggerKryptonDuoEasterEgg}
-        title="Click Kal-El & Krypto or Kara to fly together!"
-        aria-label="Trigger Kal-El and Krypto flyby easter egg"
-        className="hidden md:block cursor-pointer select-none absolute left-[8px] top-0 w-72 z-20 bg-transparent border-0 p-0 focus-visible:outline-2 focus-visible:outline-light-primary"
-      >
-        <ResilientImage
-          key={`superman-${flybyKey}`}
-          src={PORTFOLIO_IMAGES.supermanKrypto}
-          alt="Ink sketch of Superman smiling with Krypto the Superdog — click for synchronized easter egg"
-          hideOnError
-          className={`w-full opacity-55 mix-blend-multiply transition-opacity duration-state-change hover:opacity-90 ${
-            flybyActive ? 'superman-flyby' : ''
-          }`}
-        />
-      </button>
-
-      {flybyActive && (
-        <div
-          id="superman-toast"
-          className="pointer-events-none absolute left-[8px] top-4 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline rounded-full px-gutter-md py-gutter-xs tag-shadow font-label text-label-md uppercase z-30"
-        >
-          LOOK! UP IN THE SKY! // KAL-EL &amp; KRYPTO
-        </div>
-      )}
-
-      {/* Supergirl Easter Egg */}
-      <button
-        type="button"
-        onClick={triggerKryptonDuoEasterEgg}
-        title="Click Kara or Kal-El & Krypto to fly together!"
-        aria-label="Trigger Kara Zor-El flyby easter egg"
-        className="hidden md:block cursor-pointer select-none absolute right-[8px] top-0 w-72 z-20 bg-transparent border-0 p-0 focus-visible:outline-2 focus-visible:outline-light-secondary"
-      >
-        <ResilientImage
-          key={`supergirl-${flybyKey}`}
-          src={PORTFOLIO_IMAGES.supergirlSketch}
-          alt="Supergirl sketch — click for synchronized easter egg"
-          hideOnError
-          className={`w-full opacity-55 mix-blend-multiply transition-opacity duration-state-change hover:opacity-90 ${
-            flybyActive ? 'supergirl-flyby' : ''
-          }`}
-        />
-      </button>
-
-      {flybyActive && (
-        <div
-          id="supergirl-toast"
-          className="pointer-events-none absolute right-[8px] top-4 bg-light-secondary-container text-light-on-secondary-container border-2 border-light-outline rounded-full px-gutter-md py-gutter-xs tag-shadow font-label text-label-md uppercase z-30"
-        >
-          UP, UP &amp; AWAY! // KARA
-        </div>
-      )}
-
       <div className="section-stage-content relative z-10 w-full max-w-7xl mx-auto px-page-margin py-8 lg:py-8 flex flex-col gap-6">
         {/* Section Heading + Filter Chips */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b-2 border-light-outline pb-5">

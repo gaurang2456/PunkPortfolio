@@ -86,7 +86,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ isActive, onNavigate }
               </h1>
               <p className="hero-slam-2 font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
                 Software engineer and open-source contributor crafting AI repository intelligence,
-                resilient Spring Boot backends, and concurrent LLM inference runtimes.
+                resilient backends, and concurrent LLM inference runtimes.
               </p>
 
               {/* Primary Actions */}

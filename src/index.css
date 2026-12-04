@@ -321,60 +321,6 @@
   border-top-color: #D62828;
 }
 
-@keyframes supergirlFlyby {
-  0% {
-    transform: translate(0, 0) scale(1) rotate(0deg);
-    opacity: 0.75;
-  }
-  20% {
-    transform: translate(-36px, -6px) scale(1.06) rotate(-5deg);
-    opacity: 1;
-  }
-  55% {
-    transform: translate(-280px, -8px) scale(1.1) rotate(-8deg);
-    opacity: 1;
-  }
-  80% {
-    transform: translate(-18px, -4px) scale(1.03) rotate(3deg);
-    opacity: 0.9;
-  }
-  100% {
-    transform: translate(0, 0) scale(1) rotate(0deg);
-    opacity: 0.75;
-  }
-}
-
-.supergirl-flyby {
-  animation: supergirlFlyby 1200ms cubic-bezier(0.22, 1, 0.36, 1) 1;
-}
-
-@keyframes supermanFlyby {
-  0% {
-    transform: translate(0, 0) scale(1) rotate(0deg);
-    opacity: 0.75;
-  }
-  20% {
-    transform: translate(36px, -6px) scale(1.06) rotate(5deg);
-    opacity: 1;
-  }
-  55% {
-    transform: translate(280px, -8px) scale(1.1) rotate(8deg);
-    opacity: 1;
-  }
-  80% {
-    transform: translate(18px, -4px) scale(1.03) rotate(-3deg);
-    opacity: 0.9;
-  }
-  100% {
-    transform: translate(0, 0) scale(1) rotate(0deg);
-    opacity: 0.75;
-  }
-}
-
-.superman-flyby {
-  animation: supermanFlyby 1200ms cubic-bezier(0.22, 1, 0.36, 1) 1;
-}
-
 .section-stage {
   transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -433,8 +379,6 @@
   .marquee-track,
   .reveal-panel.panel-pop,
   .glitch-card:hover .glitch-title,
-  .supergirl-flyby,
-  .superman-flyby,
   .arsenal-spotlight {
     animation: none !important;
   }

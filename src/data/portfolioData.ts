@@ -5,8 +5,6 @@ import jimmyOlsenImg from '../assets/images/jimmy_olsen_sketch_1795847906088.jpg
 import metropolisGlobeImg from '../assets/images/metropolis_globe_watermark.svg';
 import perryWhiteImg from '../assets/images/perry_white_sketch_1795847906090.jpg';
 import snipImg from '../assets/images/snip_illustration.svg';
-import supergirlSketchImg from '../assets/images/supergirl_sketch_1795847905190.jpg';
-import supermanKryptoImg from '../assets/images/superman_krypto_sketch_1795847905273.jpg';
 import voyagerImg from '../assets/images/voyager_illustration.svg';
 
 export type ProjectCategory = 'all' | 'ai' | 'fullstack';
@@ -49,8 +47,6 @@ export interface ArsenalCard {
 export const PORTFOLIO_IMAGES = {
   metropolisGlobe: metropolisGlobeImg,
   heroKryptonPunk: heroKryptonPunkImg,
-  supermanKrypto: supermanKryptoImg,
-  supergirlSketch: supergirlSketchImg,
   codeGraph: codeGraphImg,
   voyager: voyagerImg,
   snip: snipImg,
