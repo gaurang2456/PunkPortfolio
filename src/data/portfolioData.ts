@@ -24,6 +24,11 @@ export interface ProjectItem {
   githubUrl: string;
 }
 
+export interface ExperiencePrLink {
+  label: string;
+  url: string;
+}
+
 export interface ExperienceItem {
   id: string;
   cohort: string;
@@ -31,8 +36,7 @@ export interface ExperienceItem {
   company: string;
   role: string;
   focus: string;
-  prUrl: string;
-  prLabel: string;
+  prLinks: ExperiencePrLink[];
   bulletTone: 'primary' | 'secondary';
   bullets: string[];
 }
@@ -141,8 +145,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: '0sec Labs',
     role: 'Open Source Contributor',
     focus: 'Concurrency & Lifecycle',
-    prUrl: 'https://github.com/0sec-labs/0security/pull/235',
-    prLabel: 'PR #235',
+    prLinks: [
+      { label: 'PR #235', url: 'https://github.com/0sec-labs/0security/pull/235' },
+    ],
     bulletTone: 'secondary',
     bullets: [
       'Fixed a cancellation race where queued subagent tasks could still be dispatched after session cancellation.',
@@ -157,8 +162,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: 'Lucebox',
     role: 'Open Source Contributor',
     focus: 'Inference Caching',
-    prUrl: 'https://github.com/Luce-Org/lucebox/pull/942',
-    prLabel: 'PR #942',
+    prLinks: [
+      { label: 'PR #942', url: 'https://github.com/Luce-Org/lucebox/pull/942' },
+    ],
     bulletTone: 'primary',
     bullets: [
       'Resolved Qwen4Exp prefix caching failing under concurrent workloads when snapshot budget was insufficient.',
@@ -173,13 +179,49 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: 'Rowboat',
     role: 'Open Source Contributor',
     focus: 'Distributed Sync',
-    prUrl: 'https://github.com/rowboatlabs/rowboat/pull/1156',
-    prLabel: 'PR #1156',
+    prLinks: [
+      { label: 'PR #1156', url: 'https://github.com/rowboatlabs/rowboat/pull/1156' },
+    ],
     bulletTone: 'secondary',
     bullets: [
       'Improved Outlook & Microsoft Graph rate-limit handling for background sync via shared Retry-After cooldowns.',
       'Added exponential backoff for unspecified throttling and coordinated cooldowns across mail, calendar, and contacts.',
       'Built comprehensive Outlook sync and rate-limit test suites verifying retry behavior and cooldown recovery.',
+    ],
+  },
+  {
+    id: 'runanywhere-ai',
+    cohort: 'YC W26',
+    cohortTone: 'accent',
+    company: 'RunAnywhere AI',
+    role: 'Open Source Contributor',
+    focus: 'C++ ABI & Memory Safety',
+    prLinks: [
+      { label: 'PR #1288', url: 'https://github.com/RunanywhereAI/runanywhere-sdks/pull/1288' },
+      { label: 'PR #1563', url: 'https://github.com/RunanywhereAI/runanywhere-sdks/pull/1563' },
+      { label: 'PR #1566', url: 'https://github.com/RunanywhereAI/runanywhere-sdks/pull/1566' },
+    ],
+    bulletTone: 'primary',
+    bullets: [
+      'PR #1288: Fixed memory leaks in rac_lora_entry_from_proto() by safely freeing partially allocated LoRA fields when protobuf-to-C ABI conversion fails.',
+      'PR #1563: Enabled memory-allocation failure injection tests for shared Linux builds, extending LoRA failure-path coverage beyond static builds.',
+      'PR #1566: Introduced a reusable CMake helper to unify memory-interposition conditions across LoRA and non-LLM lifecycle tests, extending failure-injection coverage to shared Linux builds.',
+    ],
+  },
+  {
+    id: 'fluentd',
+    cohort: 'CNCF',
+    cohortTone: 'primary',
+    company: 'Fluentd',
+    role: 'Open Source Contributor',
+    focus: 'TLS & Socket Cleanup',
+    prLinks: [
+      { label: 'PR #5825', url: 'https://github.com/fluent/fluentd/pull/5825' },
+    ],
+    bulletTone: 'secondary',
+    bullets: [
+      'Fixed a TCP socket file-descriptor leak during TLS setup, handshake, and certificate verification failures, ensuring proper socket cleanup while preserving the original exception.',
+      'Added regression tests covering TLS initialization, handshake, certificate verification, cleanup errors, and successful connections.',
     ],
   },
 ];
